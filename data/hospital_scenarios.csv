@@ -1,0 +1,4 @@
+hospital_size,mean_daily_demand_units
+small,10
+medium,30
+large,60

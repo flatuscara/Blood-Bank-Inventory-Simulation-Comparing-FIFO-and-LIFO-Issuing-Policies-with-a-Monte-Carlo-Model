@@ -1,0 +1,4 @@
+metric,mean_difference_FIFO_minus_LIFO,share_runs_FIFO_lower_%,share_runs_equal_%
+wastage_rate,-5.416685982100939,100.0,0.0
+shortage_rate,-0.9266866126647054,100.0,0.0
+mean_age_days,17.02894390573788,0.0,0.0
