@@ -180,13 +180,15 @@ All numbers: `results/summary_*.csv`; figures: `figures/`.
 
 ## 8. Team
 
-| Member | Student number | Main module |
-|---|---|---|
-| [Student 1] | [number] | Module 1 – Compatibility rules and parameters |
-| [Student 2] | [number] | Module 2 – Supply and demand generation |
-| [Student 3] | [number] | Module 3 – Inventory management |
-| [Student 4] | [number] | Module 4 – Allocation logic and policies |
-| [Student 5] | [number] | Module 5 – Analysis and reporting |
+## 8. Team
+
+| Member | Student number |
+|---|---|
+| İclal Karabaş | 250109009190 |
+| Abdurrahman Hacumeyir | 240109009003 |
+| Malak Judah | 240109009944 |
+| Elçin Senem Kal | 240109009007 |
+| Gökhan Kara | 230109009015 |
 
 ## 9. AI usage
 
