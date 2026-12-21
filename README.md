@@ -182,13 +182,14 @@ All numbers: `results/summary_*.csv`; figures: `figures/`.
 
 ## 8. Team
 
-| Member | Student number |
-|---|---|
-| İclal Karabaş | 250109009190 |
-| Abdurrahman Hacumeyir | 240109009003 |
-| Malak Judah | 240109009944 |
-| Elçin Senem Kal | 240109009007 |
-| Gökhan Kara | 230109009015 |
+| Member | Student number | Presentation & assigned files |
+|---|---|---|
+| İclal Karabaş | 250109009190 | Slides 1–3 (Cover, Motivation, Research question) – Report Introduction, 42-day shelf life, shortage/wastage risk, O-negative problem, 5-module overview |
+| Abdurrahman Hacumeyir | 240109009003 | Slides 4–6 (Data, Workflow, Deque policies) – `data/`, `compatibility.py`, `inventory.py`, `allocation.py` |
+| Malak Judah | 240109009944 | Slides 7–9 (Monte Carlo, Baseline, Mechanism) – `supply_demand.py`, `simulation.py`, `analysis.py` |
+| Elçin Senem Kal | 240109009007 | Slides 10–12 (O-negative, Reserve, Sensitivity) – `run_experiments.py`, `results/summary_*.csv` |
+| Gökhan Kara | 230109009015 | Slides 13–15 (Discussion, Limitations, Conclusion) – Report sections 1.4–1.6, literature comparison (Pierskalla & Roach, ABLE), Q&A coordination |
+
 
 ## 9. AI usage
 
