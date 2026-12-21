@@ -180,13 +180,18 @@ All numbers: `results/summary_*.csv`; figures: `figures/`.
 
 ## 8. Team
 
-| Member | Student number | Main module |
+## 8. Team
+
+The main Python code of the project was drafted with AI assistance, and then reviewed and run by Elçin Senem Kal. The other members reviewed and tested the code, prepared the data and literature, checked and edited the report, and prepared the presentation. All members took part in the presentation.
+
+| Member | Student number | Main contribution |
 |---|---|---|
-| İclal Karabaş | 250109009190 | Module 1 – Compatibility rules and parameters |
-| Abdurrahman Hacumeyir | 240109009003 | Module 2 – Supply and demand generation |
-| Malak Judah | 240109009944 | Module 3 – Inventory management |
-| Elçin Senem Kal | 240109009007 | Module 4 – Allocation logic and policies |
-| Gökhan Kara | 230109009015 | Module 5 – Analysis and reporting |
+| Elçin Senem Kal | 240109009007 | Drafted (with AI assistance), reviewed, and ran the main Python code (`src/`, `run_experiments.py`, `make_figures.py`); generated the simulation results and figures; set up and managed the GitHub repository; prepared and presented the baseline, mechanism, blood-group shortage, and O-negative reserve results slides |
+| Malak Judah | 240109009944 | Reviewed and corrected the code; checked the FIFO/LIFO issuing, expiry, and paired simulation logic using the tests (`tests/test_model.py`); prepared and presented the Algorithm (deque policies) and Monte Carlo Design slides |
+| İclal Karabaş | 250109009190 | Literature research on blood shelf life, ABO/Rh compatibility, and issuing policies; checked the references; wrote parts of the Introduction; prepared and presented the Cover, Motivation, and Research Question slides |
+| Abdurrahman Hacumeyir | 240109009003 | Found and entered the blood group data (Eren, 2019) in `data/`; documented the data sources and parameters; checked the daily workflow; prepared and presented the Data and Workflow slides |
+| Gökhan Kara | 230109009015 | Checked the numbers in the report against the `results/` files; edited and formatted the final report; prepared and presented the Sensitivity, Interpretation, Limitations, and Conclusion slides |
+
 
 
 ## 9. AI usage
